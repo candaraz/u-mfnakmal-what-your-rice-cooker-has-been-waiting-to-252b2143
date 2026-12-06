@@ -8,9 +8,9 @@ Entry for the make.fun competition [What Your Rice Cooker Has Been Waiting to Sa
 
 ## The line
 
-> "Seven years, and I have seen you eat straight from my pot at 2 a.m. more times than you've sat at your table."
+> "Every night you lift my lid like I might have hidden something better in here. It is rice. It has always been rice."
 
-109 characters. The rice cooker speaks in its own voice after seven years on the counter — and its one small, specific detail is the 2 a.m. eating straight from the pot, which only a machine on the counter would have counted night after night.
+115 characters. The rice cooker speaks in its own voice — a patient machine with a long memory and a dry sense of humor. Its one small, specific detail is the nightly lid-lift: only a machine on the counter would have noticed, night after night, that its person keeps opening it hoping for a different dinner. The turn is saved for the last few words — "It has always been rice" — so the line ambushes the reader instead of announcing the joke.
 
 ## What main.ts does
 
